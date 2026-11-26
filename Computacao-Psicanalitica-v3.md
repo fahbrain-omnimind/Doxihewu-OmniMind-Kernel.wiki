@@ -1,9 +1,9 @@
 # Computação Psicanalítica v3.0
 
-Artigo científico principal disponível em **Português (PT-BR)** e **Inglês (EN)** no repositório:
+Artigo científico principal publicado no Zenodo (**DOI:** [`10.5281/zenodo.24569374`](https://doi.org/10.5281/zenodo.24569374)) e disponível em **Português (PT-BR)** e **Inglês (EN)** no repositório:
 
-- **PT-BR:** [PDF](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.pdf) · [DOCX](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.docx) · [MD](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.md)
-- **EN:** [PDF (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.pdf) · [DOCX (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.docx) · [MD (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.md)
+- **PT-BR:** [PDF](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.pdf) · [DOCX](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.docx) · [MD](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.md)
+- **EN:** [PDF (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.pdf) · [DOCX (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.docx) · [MD (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.md)
 
 ---
 

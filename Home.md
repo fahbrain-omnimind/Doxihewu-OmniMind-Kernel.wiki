@@ -9,10 +9,11 @@ Esta Wiki organiza o roteiro técnico, a arquitetura pública, a trilha de repro
 ## Links Rápidos
 
 - **Portal Científico (GitHub Pages):** `https://fahbrain-omnimind.github.io/Doxihewu-OmniMind-Kernel/`
+- **Zenodo DOI (*Computação Psicanalítica v3.0* + Banco Unificado):** https://doi.org/10.5281/zenodo.24569374
 - **Artigo Computação Psicanalítica v3.0 (PT-BR):**
-  - [PDF](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.pdf) · [DOCX](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.docx) · [Markdown](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0.md)
+  - [PDF](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.pdf) · [DOCX](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.docx) · [Markdown](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0.md)
 - **Artigo Computational Psychoanalysis v3.0 (EN):**
-  - [PDF (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.pdf) · [DOCX (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.docx) · [Markdown (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/papers/Computacao_Psicanalitica_v3.0_EN.md)
+  - [PDF (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.pdf) · [DOCX (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.docx) · [Markdown (EN)](https://github.com/fahbrain-omnimind/Doxihewu-OmniMind-Kernel/blob/main/docs/zenodo_packs/computacao_psicanalitica_v3_20261126/Computacao_Psicanalitica_v3.0_EN.md)
 
 ---
 
