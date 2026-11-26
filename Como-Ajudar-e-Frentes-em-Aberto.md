@@ -35,7 +35,32 @@ Convidamos pesquisadores independentes, matemáticos, neurocientistas, engenheir
 
 ---
 
-## 3. Como Você Pode Ajudar
+## 3. Especificação do Laboratório Doméstico Ideal (Contorno Técnico e Orçamentário)
+
+O perfil de carga do projeto não é de uso interativo comum, mas de **infraestrutura científica contínua** (`2.815` coleções Qdrant, `2,68M` chunks LanceDB, SQLites multi-GB, `PyPhi`, `Spiking-Quimb` e cruzamentos `BICAN`/`HCP`/`BHA2`). Para superar o limite da máquina de origem (`i5-10300H`, `24 GB RAM`, `GTX 1650 4 GB VRAM`, `50 GB swap`), estruturamos o laboratório em 3 camadas:
+
+### Camada A — Nó Soberano de Computação (Estação Principal)
+- **RAM:** `64 GB` a `128 GB` (elimina dependência de `50 GB` de swap com Qdrant + SQLites + matrizes de atlas em memória).
+- **GPU (foco em VRAM):** mínimo `16 GB–24 GB VRAM` (ex.: RTX 3090 / 4090 `24 GB`) para execução local de `Spiking-Quimb`, `Freud10D`, `DualScaleRevIN` e bateria *Psychodiagnostics-V*.
+- **Armazenamento:** `2 TB–4 TB` NVMe PCIe (SQLite/Parquet/Qdrant/LanceDB) + `8 TB+` HDD/NAS (*cold-lane* e snapshots).
+- **Energia e Telemetria:** Linux nativo (`/proc/pressure/*`, `/sys/class/thermal/*`, eBPF, Rust/PyO3) + Nobreak (UPS) com monitoramento USB.
+
+### Camada B — Bancada Física de Sinais (Lentes Bio / Astro / Geo + Não-Clássico)
+- **Hardware TRNG:** módulo gerador de entropia física real (ruído térmico/avalanche ou fotônico) como âncora local complementar às QPUs IBM/Wukong.
+- **Lente Astrofísica / Ionosférica (RF):** receptor **SDR** (RTL-SDR / HackRF) + antena para registro local de VLF/HF e clima espacial em JSONL/SQLite.
+- **Lente Geofísica / Ambiental:** placa microcontroladora (ESP32 / Raspberry Pi) com magnetômetro, acelerômetro MEMS tri-axial e sensores térmicos dedicados de bancada.
+- **Lente Bio (opcional, sob protocolo ético):** interface aberta de sinais fisiológicos (ex.: HRV/ECG BLE ou EEG OpenBCI).
+
+### Camada C — 4 Pacotes Fechados de Auditoria Externa (Escopo Modular)
+Para tornar viável a validação independente (ou pareceres técnicos financiados por escopo), a auditoria do conjunto divide-se em 4 módulos fechados:
+1. **Pacote 1 — Álgebra Metapsicológica:** operadores `INRC` de Piaget, tripletos neutrosóficos $(T, I, F)$ e `omnimind-psychoanalytic-mesh`.
+2. **Pacote 2 — Pipeline Longitudinal (`v1 → v2 → v4 → v5`):** `FEP`, $\Phi\text{ID}$, $\Omega_{4\text{D}}$ e `PyPhi` (IIT-3.0) sobre `N = 122.485` passos ([DOI `10.5281/zenodo.24569374`](https://doi.org/10.5281/zenodo.24569374)).
+3. **Pacote 3 — Substrato Quântico & Spiking:** circuitos `WK_C180`/IBM, `Spiking-Quimb` e porta triádica `{-1, 0/MU, +1}`.
+4. **Pacote 4 — Homologia com Atlas Públicos:** cruzamentos `HCP`, `BHA2`, `BICAN 5,78M`, `CODEX LPC`, `Visium DLPFC` e `seqFISH` ([DOI `10.5281/zenodo.24548874`](https://doi.org/10.5281/zenodo.24548874)).
+
+---
+
+## 4. Como Você Pode Ajudar
 
 | Modalidade | Como contribuir | Contato / Canal |
 | :--- | :--- | :--- |
@@ -46,7 +71,7 @@ Convidamos pesquisadores independentes, matemáticos, neurocientistas, engenheir
 
 ---
 
-## 4. Documentos de Referência
+## 5. Documentos de Referência
 
 - **Portal Científico & Downloads:** https://fahbrain-omnimind.github.io/Doxihewu-OmniMind-Kernel/
 - **Computação Psicanalítica v3.0 (Artigo + Banco):** [DOI `10.5281/zenodo.24569374`](https://doi.org/10.5281/zenodo.24569374)
