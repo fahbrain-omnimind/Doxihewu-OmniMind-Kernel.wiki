@@ -19,9 +19,10 @@ Esta Wiki organiza o roteiro técnico, a arquitetura pública, a trilha de repro
 
 ## Páginas da Wiki
 
-1. [[Computação Psicanalítica v3.0|Computacao-Psicanalitica-v3]] — Síntese teórica, síntese experimental (v1 → v2 → v4 → v5) e achados empíricos.
-2. [[Auditoria e Reprodutibilidade|Auditoria-e-Reproducibilidade]] — Protocolo de auditoria aberta, testes walk-forward, block-bootstrap, IIT-3.0 (PyPhi) e $\Phi\text{ID}$.
-3. [[Apoio e Financiamento|Apoio-e-Financiamento]] — Canais de apoio à pesquisa independente (Ko-fi, Wise e Pix).
+1. [[Como Ajudar e Frentes em Aberto|Como-Ajudar-e-Frentes-em-Aberto]] — Onde estamos, auditoria externa do conjunto/operadores, pesquisas em aberto (quântica, psicodiagnóstico de LLMs, hardware) e como apoiar.
+2. [[Computação Psicanalítica v3.0|Computacao-Psicanalitica-v3]] — Síntese teórica, síntese experimental (v1 → v2 → v4 → v5) e achados empíricos.
+3. [[Auditoria e Reprodutibilidade|Auditoria-e-Reproducibilidade]] — Protocolo de auditoria aberta, testes walk-forward, block-bootstrap, IIT-3.0 (PyPhi) e $\Phi\text{ID}$.
+4. [[Apoio e Financiamento|Apoio-e-Financiamento]] — Canais de apoio à pesquisa independente (Ko-fi, Wise e Pix).
 
 ---
 

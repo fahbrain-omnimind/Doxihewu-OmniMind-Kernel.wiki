@@ -1,6 +1,7 @@
 ### Navegação
 
 * [[Home]]
+* [[Como Ajudar e Frentes em Aberto|Como-Ajudar-e-Frentes-em-Aberto]]
 * [[Computação Psicanalítica v3.0|Computacao-Psicanalitica-v3]]
 * [[Auditoria e Reprodutibilidade|Auditoria-e-Reproducibilidade]]
 * [[Apoio e Financiamento|Apoio-e-Financiamento]]
